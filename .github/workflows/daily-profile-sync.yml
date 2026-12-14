@@ -1,0 +1,40 @@
+name: Daily Profile Activity Sync
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC (10:00 AM Bangladesh Time, UTC+6)
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync GitHub profile snapshot
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/sync_profile.py
+
+      - name: Commit and push daily snapshot
+        run: |
+          git config user.name "Md. Sakhaut Hossin"
+          git config user.email "sakhaut.roky18@gmail.com"
+          git add data/profile-snapshot.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            DATE_BD=$(TZ="Asia/Dhaka" date +"%Y-%m-%d")
+            git commit -m "chore(sync): daily profile activity snapshot (${DATE_BD})"
+            git push
+          fi
