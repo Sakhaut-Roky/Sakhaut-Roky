@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://roky-portfolio-beta.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/sakhautroky.com-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="sakhautroky.com" />
   </a>
   <a href="https://www.devsolutionsbd.com" target="_blank">
     <img src="https://img.shields.io/badge/DevSolutions_BD-0B1120?style=for-the-badge&logo=rocket&logoColor=818CF8" alt="DevSolutions BD" />
@@ -54,7 +54,7 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 | **WatermarkRemoverAI** | Automated AI platform for watermark detection, segmentation, and deep inpainting with modular REST inference pipelines. | `Python` `FastAPI` `Computer Vision` `Deep Learning` | [Repository](https://github.com/Sakhaut-Roky/WatermarkRemoverAI) |
 | **AZTEC Career Compass** | International work-visa & overseas manpower recruitment platform built for AZTEC Manpower (RL-2145). | `Next.js` `TypeScript` `Tailwind CSS` | [Repository](https://github.com/Sakhaut-Roky/aztec-career-compass) · [Live&nbsp;↗](https://aztec-manpower.vercel.app) |
 | **Padma News & BTimes News** | High-performance Bangla & English digital newsrooms built on Next.js 16, React 19, and Tailwind CSS v4. | `Next.js 16` `React 19` `Tailwind CSS v4` | [Padma](https://github.com/Sakhaut-Roky/padma-news) · [BTimes](https://github.com/Sakhaut-Roky/btimes-news) · [Demo&nbsp;↗](https://padma-news.vercel.app) |
-| **DevSolutions BD** | Enterprise AI automation & SaaS agency platform showcasing ERP, e-commerce, and smart POS products. | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | [Agency&nbsp;↗](https://www.devsolutionsbd.com) · [Portfolio&nbsp;↗](https://roky-portfolio-beta.vercel.app) |
+| **DevSolutions BD** | Enterprise AI automation & SaaS agency platform showcasing ERP, e-commerce, and smart POS products. | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | [Agency&nbsp;↗](https://www.devsolutionsbd.com) · [sakhautroky.com&nbsp;↗](https://roky-portfolio-beta.vercel.app) |
 
 <details>
 <summary><b>Explore Additional Public Repositories (MERN Full-Stack &amp; Frontend Archives)</b></summary>
@@ -111,7 +111,7 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 ---
 
 <div align="center">
-  <a href="mailto:sakhaut.roky18@gmail.com">
+  <a href="https://roky-portfolio-beta.vercel.app" target="_blank">
     <img src="./assets/footer-banner.svg" alt="Let's engineer something scalable, fast & security-hardened — Md. Sakhaut Hossin (Roky)" width="100%" />
   </a>
 </div>
