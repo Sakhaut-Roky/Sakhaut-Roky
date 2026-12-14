@@ -8,7 +8,7 @@
   <a href="https://roky-portfolio-beta.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="https://devsolutions-bd.vercel.app" target="_blank">
+  <a href="https://www.devsolutionsbd.com" target="_blank">
     <img src="https://img.shields.io/badge/DevSolutions_BD-0B1120?style=for-the-badge&logo=rocket&logoColor=818CF8" alt="DevSolutions BD" />
   </a>
   <a href="https://www.fiverr.com/roky60" target="_blank">
@@ -26,11 +26,11 @@
 
 ### Overview
 
-I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architect, and Cyber Security Specialist** from Dhaka, Bangladesh, and the founder of **[DevSolutions BD](https://devsolutions-bd.vercel.app)**. Since 2017, I have engineered **150+ production web applications, SaaS platforms, AI automation tools, and security-hardened APIs** for **80+ international clients**.
+I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architect, and Cyber Security Specialist** from Dhaka, Bangladesh, and the founder of **[DevSolutions BD](https://www.devsolutionsbd.com)**. Since 2017, I have engineered **150+ production web applications, SaaS platforms, AI automation tools, and security-hardened APIs** for **80+ international clients**.
 
 | Focus | Details |
 | :--- | :--- |
-| **Role & Brand** | Founder & Principal Engineer at **[DevSolutions BD](https://devsolutions-bd.vercel.app)** |
+| **Role & Brand** | Founder & Principal Engineer at **[DevSolutions BD](https://www.devsolutionsbd.com)** |
 | **Core Architecture** | Next.js, React, TypeScript, Node.js, Python (FastAPI / Django), PostgreSQL & MongoDB |
 | **Security Mindset** | OWASP Top 10 mitigation, JWT/OAuth2/RBAC hardening, API rate limiting & AppSec audits |
 | **Education** | B.Sc. in Computer Science & Engineering (CSE) — *Institute of Science and Technology (IST), Dhaka* |
@@ -54,7 +54,7 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 | **WatermarkRemoverAI** | Automated AI platform for watermark detection, segmentation, and deep inpainting with modular REST inference pipelines. | `Python` `FastAPI` `Computer Vision` `Deep Learning` | [Repository](https://github.com/Sakhaut-Roky/WatermarkRemoverAI) |
 | **AZTEC Career Compass** | International work-visa & overseas manpower recruitment platform built for AZTEC Manpower (RL-2145). | `Next.js` `TypeScript` `Tailwind CSS` | [Repository](https://github.com/Sakhaut-Roky/aztec-career-compass) · [Live&nbsp;↗](https://aztec-manpower.vercel.app) |
 | **Padma News & BTimes News** | High-performance Bangla & English digital newsrooms built on Next.js 16, React 19, and Tailwind CSS v4. | `Next.js 16` `React 19` `Tailwind CSS v4` | [Padma](https://github.com/Sakhaut-Roky/padma-news) · [BTimes](https://github.com/Sakhaut-Roky/btimes-news) · [Demo&nbsp;↗](https://padma-news.vercel.app) |
-| **DevSolutions BD** | Enterprise AI automation & SaaS agency platform showcasing ERP, e-commerce, and smart POS products. | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | [Agency&nbsp;↗](https://devsolutions-bd.vercel.app) · [Portfolio&nbsp;↗](https://roky-portfolio-beta.vercel.app) |
+| **DevSolutions BD** | Enterprise AI automation & SaaS agency platform showcasing ERP, e-commerce, and smart POS products. | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | [Agency&nbsp;↗](https://www.devsolutionsbd.com) · [Portfolio&nbsp;↗](https://roky-portfolio-beta.vercel.app) |
 
 <details>
 <summary><b>Explore Additional Public Repositories (MERN Full-Stack &amp; Frontend Archives)</b></summary>
