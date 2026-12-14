@@ -97,8 +97,8 @@ With **9+ years of hands-on experience** (since 2017) and **150+ delivered proje
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sakhaut-Roky&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1" alt="Sakhaut-Roky GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakhaut-Roky&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Sakhaut-Roky&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1" alt="Sakhaut-Roky GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakhaut-Roky&layout=compact&exclude_repo=dsbd-newspaper-1&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" />
 </div>
 
 <div align="center">
