@@ -1,0 +1,46 @@
+{
+  "username": "Sakhaut-Roky",
+  "synced_at_utc": "2026-12-14T03:59:48Z",
+  "synced_at_bd": "2026-12-14 09:59 AM (+06)",
+  "public_repos": 25,
+  "followers": 2,
+  "following": 6,
+  "recent_public_repos": [
+    {
+      "name": "padma-news",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-07T17:01:48Z",
+      "stars": 0
+    },
+    {
+      "name": "dr-mostafa-kamal-russell",
+      "language": "TypeScript",
+      "pushed_at": "2026-12-07T01:02:33Z",
+      "stars": 0
+    },
+    {
+      "name": "dr-mostafa-kamal-russell-backend",
+      "language": "Python",
+      "pushed_at": "2026-12-06T14:43:58Z",
+      "stars": 0
+    },
+    {
+      "name": "btimes-news",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-05T02:52:45Z",
+      "stars": 0
+    },
+    {
+      "name": "aztec-career-compass",
+      "language": "TypeScript",
+      "pushed_at": "2026-11-29T04:18:51Z",
+      "stars": 0
+    },
+    {
+      "name": "dsbd-newspaper-1",
+      "language": "HTML",
+      "pushed_at": "2026-11-05T17:19:57Z",
+      "stars": 0
+    }
+  ]
+}
