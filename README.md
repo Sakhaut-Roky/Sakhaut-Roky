@@ -77,17 +77,17 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
     <tr>
       <td align="center" width="50%">
         <sub><b>FRONTEND &amp; INTERFACE ENGINEERING</b></sub><br /><br />
-        <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,figma&perline=9&theme=dark" alt="Frontend Tech Stack" />
+        <img height="36" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,vite,html,css,figma&perline=9&theme=dark" alt="Frontend Tech Stack" />
       </td>
       <td align="center" width="50%">
         <sub><b>BACKEND, APIS &amp; DATABASES</b></sub><br /><br />
-        <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,postgres,mongodb,mysql,firebase&perline=9&theme=dark" alt="Backend & Database Tech Stack" />
+        <img height="36" src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,django,postgres,mongodb,mysql,firebase&perline=9&theme=dark" alt="Backend & Database Tech Stack" />
       </td>
     </tr>
     <tr>
       <td align="center" colspan="2">
         <sub><b>CLOUD, DEVOPS &amp; SYSTEMS TOOLING</b></sub><br /><br />
-        <img src="https://skillicons.dev/icons?i=docker,vercel,git,github,linux,vscode,postman,cpp,c&perline=9&theme=dark" alt="DevOps & Tooling Stack" />
+        <img height="36" src="https://skillicons.dev/icons?i=docker,vercel,git,github,linux,vscode,postman,cpp,c&perline=9&theme=dark" alt="DevOps & Tooling Stack" />
       </td>
     </tr>
   </table>
@@ -98,8 +98,8 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 ### GitHub Engineering Metrics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sakhaut-Roky&show_icons=true&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&ring_color=38BDF8" alt="Md. Sakhaut Hossin GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakhaut-Roky&layout=compact&langs_count=6&exclude_repo=dsbd-newspaper-1&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&text_color=CBD5E1" alt="Most Used Languages" />
+  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=Sakhaut-Roky&show_icons=true&count_private=true&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&ring_color=38BDF8" alt="Md. Sakhaut Hossin GitHub Stats" />
+  <img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakhaut-Roky&layout=compact&langs_count=6&exclude_repo=dsbd-newspaper-1&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&text_color=CBD5E1" alt="Most Used Languages" />
 </div>
 
 <br />
