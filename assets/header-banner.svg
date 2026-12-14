@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Md. Sakhaut Hossin (Roky) — Software Engineer, Full-Stack Architect &amp; Cyber Security Specialist">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#0A101E"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="70%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="88%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="310" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#dotGrid)"/>
+    <rect width="1200" height="310" fill="url(#glowLeft)"/>
+    <rect width="1200" height="310" fill="url(#glowRight)"/>
+
+    <!-- Top Gradient Accent Strip -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+    <!-- Subtle Decorative Circuit Lines -->
+    <path d="M 680 0 L 725 45 L 725 310" stroke="#1E293B" stroke-width="1" fill="none" opacity="0.6"/>
+    <circle cx="725" cy="45" r="3" fill="#38BDF8" opacity="0.7"/>
+
+    <!-- LEFT SECTION: Identity -->
+    <!-- Status Pill -->
+    <rect x="48" y="38" width="388" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="66" cy="52" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="80" y="56.5" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">
+      FOUNDER @ DEVSOLUTIONS BD • GLOBAL REMOTE
+    </text>
+
+    <!-- Main Name -->
+    <text x="48" y="122" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-0.6">
+      Md. Sakhaut Hossin (Roky)
+    </text>
+
+    <!-- Headline Role -->
+    <text x="48" y="158" fill="#38BDF8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" letter-spacing="0.2">
+      Software Engineer  •  Full-Stack Architect  •  Cyber Security Specialist
+    </text>
+
+    <!-- Short Value Prop -->
+    <text x="48" y="192" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">
+      Building scalable SaaS platforms, AI-powered web systems, and OWASP-hardened APIs.
+    </text>
+
+    <!-- Tech Pill Strip -->
+    <g font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">
+      <rect x="48" y="220" width="84" height="28" rx="7" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="90" y="238" text-anchor="middle" fill="#7DD3FC">Next.js</text>
+
+      <rect x="142" y="220" width="102" height="28" rx="7" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="193" y="238" text-anchor="middle" fill="#7DD3FC">TypeScript</text>
+
+      <rect x="254" y="220" width="82" height="28" rx="7" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="295" y="238" text-anchor="middle" fill="#7DD3FC">Node.js</text>
+
+      <rect x="346" y="220" width="128" height="28" rx="7" fill="#0F172A" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="410" y="238" text-anchor="middle" fill="#7DD3FC">Python / FastAPI</text>
+
+      <rect x="484" y="220" width="116" height="28" rx="7" fill="#0F172A" stroke="#312E81" stroke-width="1"/>
+      <text x="542" y="238" text-anchor="middle" fill="#C4B5FD">OWASP AppSec</text>
+    </g>
+
+    <!-- Subtle Bottom Location Line -->
+    <text x="48" y="276" fill="#64748B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+      Dhaka, Bangladesh  •  B.Sc. in CSE (IST)  •  github.com/Sakhaut-Roky
+    </text>
+
+    <!-- RIGHT SECTION: Terminal Profile Card -->
+    <rect x="760" y="38" width="396" height="234" rx="12" fill="#0B1120" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.4"/>
+    <!-- Terminal Top Bar -->
+    <rect x="760" y="38" width="396" height="32" rx="12" fill="#111827"/>
+    <rect x="760" y="58" width="396" height="12" fill="#111827"/>
+    <line x1="760" y1="70" x2="1156" y2="70" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="780" cy="54" r="5" fill="#EF4444" opacity="0.85"/>
+    <circle cx="797" cy="54" r="5" fill="#F59E0B" opacity="0.85"/>
+    <circle cx="814" cy="54" r="5" fill="#10B981" opacity="0.85"/>
+    <text x="958" y="58" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+      roky@devsolutions: ~/profile
+    </text>
+
+    <!-- Terminal Lines -->
+    <g font-family="'Cascadia Code', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8">
+      <text x="780" y="98" fill="#10B981">$</text>
+      <text x="794" y="98" fill="#E2E8F0">cat engineer.json</text>
+
+      <text x="780" y="122" fill="#64748B">{</text>
+      <text x="794" y="143" fill="#38BDF8">"role"<tspan fill="#94A3B8">:</tspan> <tspan fill="#A7F3D0">"Full-Stack &amp; AppSec Engineer"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="794" y="165" fill="#38BDF8">"brand"<tspan fill="#94A3B8">:</tspan> <tspan fill="#A7F3D0">"DevSolutions BD"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="794" y="187" fill="#38BDF8">"experience"<tspan fill="#94A3B8">:</tspan> <tspan fill="#FDE68A">"9+ Years (Since 2017)"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="794" y="209" fill="#38BDF8">"delivered"<tspan fill="#94A3B8">:</tspan> <tspan fill="#FDE68A">"150+ Projects • 80+ Clients"</tspan><tspan fill="#64748B">,</tspan></text>
+      <text x="794" y="231" fill="#38BDF8">"status"<tspan fill="#94A3B8">:</tspan> <tspan fill="#34D399">"Open to Global &amp; Enterprise"</tspan></text>
+      <text x="780" y="253" fill="#64748B">}</text>
+    </g>
+
+    <!-- Outer Subtle Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="308.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  </g>
+</svg>
