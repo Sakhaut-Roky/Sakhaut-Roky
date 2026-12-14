@@ -6,19 +6,19 @@
 
 <div align="center">
   <a href="https://roky-portfolio-beta.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0F172A" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
   <a href="https://devsolutions-bd.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/DevSolutions_BD-Agency-0B1120?style=for-the-badge&logo=rocket&logoColor=818CF8&labelColor=0F172A" alt="DevSolutions BD" />
+    <img src="https://img.shields.io/badge/DevSolutions_BD-0B1120?style=for-the-badge&logo=rocket&logoColor=818CF8" alt="DevSolutions BD" />
   </a>
   <a href="https://www.fiverr.com/roky60" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-roky60-0B1120?style=for-the-badge&logo=fiverr&logoColor=1DBF73&labelColor=0F172A" alt="Fiverr" />
+    <img src="https://img.shields.io/badge/Fiverr-0B1120?style=for-the-badge&logo=fiverr&logoColor=1DBF73" alt="Fiverr" />
   </a>
   <a href="mailto:sakhaut.roky18@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-0B1120?style=for-the-badge&logo=gmail&logoColor=F87171&labelColor=0F172A" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
   </a>
   <a href="https://wa.me/8801737327209" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat-0B1120?style=for-the-badge&logo=whatsapp&logoColor=34D399&labelColor=0F172A" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-0B1120?style=for-the-badge&logo=whatsapp&logoColor=34D399" alt="WhatsApp" />
   </a>
 </div>
 
@@ -49,12 +49,12 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 
 | Project | Overview | Architecture | Links |
 | :--- | :--- | :--- | :--- |
-| **Dr. Mostafa Kamal Russell Platform** | Official bilingual intellectual platform, research archive, essays & monograph publishing suite backed by a standalone multi-admin API. | `Next.js` `TypeScript` `FastAPI` `Docker` | [Frontend](https://github.com/Sakhaut-Roky/dr-mostafa-kamal-russell) · [Backend](https://github.com/Sakhaut-Roky/dr-mostafa-kamal-russell-backend) · [Live ↗](https://dr-mostafa-kamal-russell.vercel.app) |
+| **Dr. Mostafa Kamal Russell Platform** | Official bilingual intellectual platform, research archive, essays & monograph publishing suite backed by a standalone multi-admin API. | `Next.js` `TypeScript` `FastAPI` `Docker` | [Frontend](https://github.com/Sakhaut-Roky/dr-mostafa-kamal-russell) · [Backend](https://github.com/Sakhaut-Roky/dr-mostafa-kamal-russell-backend) · [Live&nbsp;↗](https://dr-mostafa-kamal-russell.vercel.app) |
 | **NovaPOS Full-Stack SaaS** | Enterprise point-of-sale & business operations suite pairing a React 18 frontend with dual Node.js/Express & Django REST backends. | `React 18` `Node.js` `Django REST` `Docker` | [Repository](https://github.com/Sakhaut-Roky/nova-pos-fullstack) |
 | **WatermarkRemoverAI** | Automated AI platform for watermark detection, segmentation, and deep inpainting with modular REST inference pipelines. | `Python` `FastAPI` `Computer Vision` `Deep Learning` | [Repository](https://github.com/Sakhaut-Roky/WatermarkRemoverAI) |
-| **AZTEC Career Compass** | International work-visa & overseas manpower recruitment platform built for AZTEC Manpower (RL-2145). | `Next.js` `TypeScript` `Tailwind CSS` | [Repository](https://github.com/Sakhaut-Roky/aztec-career-compass) · [Live ↗](https://aztec-manpower.vercel.app) |
-| **Padma News & BTimes News** | High-performance Bangla & English digital newsrooms built on Next.js 16, React 19, and Tailwind CSS v4. | `Next.js 16` `React 19` `Tailwind CSS v4` | [Padma](https://github.com/Sakhaut-Roky/padma-news) · [BTimes](https://github.com/Sakhaut-Roky/btimes-news) · [Demo ↗](https://padma-news.vercel.app) |
-| **DevSolutions BD** | Enterprise AI automation & SaaS agency platform showcasing ERP, e-commerce, and smart POS products. | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | [Agency ↗](https://devsolutions-bd.vercel.app) · [Portfolio ↗](https://roky-portfolio-beta.vercel.app) |
+| **AZTEC Career Compass** | International work-visa & overseas manpower recruitment platform built for AZTEC Manpower (RL-2145). | `Next.js` `TypeScript` `Tailwind CSS` | [Repository](https://github.com/Sakhaut-Roky/aztec-career-compass) · [Live&nbsp;↗](https://aztec-manpower.vercel.app) |
+| **Padma News & BTimes News** | High-performance Bangla & English digital newsrooms built on Next.js 16, React 19, and Tailwind CSS v4. | `Next.js 16` `React 19` `Tailwind CSS v4` | [Padma](https://github.com/Sakhaut-Roky/padma-news) · [BTimes](https://github.com/Sakhaut-Roky/btimes-news) · [Demo&nbsp;↗](https://padma-news.vercel.app) |
+| **DevSolutions BD** | Enterprise AI automation & SaaS agency platform showcasing ERP, e-commerce, and smart POS products. | `Next.js` `TypeScript` `Tailwind CSS` `Framer Motion` | [Agency&nbsp;↗](https://devsolutions-bd.vercel.app) · [Portfolio&nbsp;↗](https://roky-portfolio-beta.vercel.app) |
 
 <details>
 <summary><b>Explore Additional Public Repositories (MERN Full-Stack &amp; Frontend Archives)</b></summary>
@@ -64,7 +64,7 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 | :--- | :--- | :--- | :--- |
 | **Tools Bazar** | Full-stack MERN e-commerce storefront & REST API for industrial tools and hardware. | `React` `Node.js` `Express` `MongoDB` | [Client](https://github.com/Sakhaut-Roky/tools-bazar-client) · [Server](https://github.com/Sakhaut-Roky/tools-bazar-server) |
 | **Warehouse Management System** | Full-stack inventory & warehouse operations app with stock lifecycle tracking. | `React` `Node.js` `Express` `MongoDB` | [Client](https://github.com/Sakhaut-Roky/warehouse-management-system-client) · [Server](https://github.com/Sakhaut-Roky/warehouse-management-system-server) |
-| **DSBD Newspaper Showcase** | Responsive editorial newspaper layout prototype for DevSolutions BD. | `HTML5` `CSS3` `JavaScript` | [Repository](https://github.com/Sakhaut-Roky/dsbd-newspaper-1) · [Live ↗](https://dsbd-newspaper-1.vercel.app) |
+| **DSBD Newspaper Showcase** | Responsive editorial newspaper layout prototype for DevSolutions BD. | `HTML5` `CSS3` `JavaScript` | [Repository](https://github.com/Sakhaut-Roky/dsbd-newspaper-1) · [Live&nbsp;↗](https://dsbd-newspaper-1.vercel.app) |
 
 </details>
 
@@ -98,9 +98,8 @@ I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architec
 ### GitHub Engineering Metrics
 
 <div align="center">
-  <img height="168" src="https://github-readme-stats.vercel.app/api?username=Sakhaut-Roky&show_icons=true&include_all_commits=true&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&ring_color=38BDF8" alt="Md. Sakhaut Hossin GitHub Stats" />
-  &nbsp;
-  <img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakhaut-Roky&layout=compact&langs_count=6&exclude_repo=dsbd-newspaper-1&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&text_color=CBD5E1" alt="Most Used Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sakhaut-Roky&show_icons=true&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&icon_color=06B6D4&text_color=CBD5E1&ring_color=38BDF8" alt="Md. Sakhaut Hossin GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sakhaut-Roky&layout=compact&langs_count=6&exclude_repo=dsbd-newspaper-1&bg_color=0B1120&border_color=1E293B&border_radius=12&title_color=38BDF8&text_color=CBD5E1" alt="Most Used Languages" />
 </div>
 
 <br />
