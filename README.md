@@ -11,6 +11,9 @@
   <a href="https://www.devsolutionsbd.com" target="_blank">
     <img src="https://img.shields.io/badge/DevSolutions_BD-0B1120?style=for-the-badge&logo=rocket&logoColor=818CF8" alt="DevSolutions BD" />
   </a>
+  <a href="https://www.linkedin.com/in/sakhaut-roky" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
   <a href="https://www.fiverr.com/roky60" target="_blank">
     <img src="https://img.shields.io/badge/Fiverr-0B1120?style=for-the-badge&logo=fiverr&logoColor=1DBF73" alt="Fiverr" />
   </a>
@@ -26,14 +29,14 @@
 
 ### Overview
 
-I'm **Md. Sakhaut Hossin (Roky)** — a **Software Engineer, Full-Stack Architect, and Cyber Security Specialist** from Dhaka, Bangladesh, and the founder of **[DevSolutions BD](https://www.devsolutionsbd.com)**. Since 2017, I have engineered **150+ production web applications, SaaS platforms, AI automation tools, and security-hardened APIs** for **80+ international clients**.
+I'm **Md. Sakhaut Hossin (Roky)** — a **Full-Stack Web Developer** and the **Founder & CEO of [DevSolutions BD](https://www.devsolutionsbd.com)**, based in **Kushtia, Bangladesh** with dual offices in **Kushtia & Dhaka**. With **5+ years of production experience**, I have engineered **100+ web applications, SaaS platforms, AI automation tools, and security-hardened APIs** for **80+ international clients** worldwide.
 
 | Focus | Details |
 | :--- | :--- |
-| **Role & Brand** | Founder & Principal Engineer at **[DevSolutions BD](https://www.devsolutionsbd.com)** |
-| **Core Architecture** | Next.js, React, TypeScript, Node.js, Python (FastAPI / Django), PostgreSQL & MongoDB |
-| **Security Mindset** | OWASP Top 10 mitigation, JWT/OAuth2/RBAC hardening, API rate limiting & AppSec audits |
-| **Education** | B.Sc. in Computer Science & Engineering (CSE) — *Institute of Science and Technology (IST), Dhaka* |
+| **Role & Brand** | Founder, CEO & Lead Full-Stack Web Developer at **[DevSolutions BD](https://www.devsolutionsbd.com)** (Kushtia & Dhaka Offices) |
+| **Core Architecture** | Next.js, React, TypeScript, Node.js, Python (FastAPI / Django), PostgreSQL (Neon / Drizzle) & MongoDB |
+| **Security Mindset** | OWASP Top 10 mitigation, Better Auth / JWT / OAuth2 / RBAC hardening, API rate limiting & Dockerized VPS deployments |
+| **Education** | B.Sc. (Hons.) in Computer Science & Engineering (CSE) — *Institute of Science and Technology (IST), Dhaka* (2021) |
 
 ---
 
