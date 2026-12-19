@@ -1,11 +1,17 @@
 {
   "username": "Sakhaut-Roky",
-  "synced_at_utc": "2026-12-18T10:19:52Z",
-  "synced_at_bd": "2026-12-18 04:19 PM (+06)",
-  "public_repos": 25,
+  "synced_at_utc": "2026-12-19T09:51:49Z",
+  "synced_at_bd": "2026-12-19 03:51 PM (+06)",
+  "public_repos": 26,
   "followers": 2,
   "following": 6,
   "recent_public_repos": [
+    {
+      "name": "jonotar-odhikar",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-18T22:08:49Z",
+      "stars": 0
+    },
     {
       "name": "padma-news",
       "language": "JavaScript",
@@ -34,12 +40,6 @@
       "name": "aztec-career-compass",
       "language": "TypeScript",
       "pushed_at": "2026-11-29T04:18:51Z",
-      "stars": 0
-    },
-    {
-      "name": "dsbd-newspaper-1",
-      "language": "HTML",
-      "pushed_at": "2026-11-05T17:19:57Z",
       "stars": 0
     }
   ]
