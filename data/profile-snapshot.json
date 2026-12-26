@@ -1,11 +1,17 @@
 {
   "username": "Sakhaut-Roky",
-  "synced_at_utc": "2026-12-25T11:19:45Z",
-  "synced_at_bd": "2026-12-25 05:19 PM (+06)",
+  "synced_at_utc": "2026-12-26T10:49:15Z",
+  "synced_at_bd": "2026-12-26 04:49 PM (+06)",
   "public_repos": 26,
   "followers": 2,
   "following": 6,
   "recent_public_repos": [
+    {
+      "name": "padma-news",
+      "language": "JavaScript",
+      "pushed_at": "2026-12-25T20:24:08Z",
+      "stars": 0
+    },
     {
       "name": "btimes-news",
       "language": "JavaScript",
@@ -16,12 +22,6 @@
       "name": "jonotar-odhikar",
       "language": "JavaScript",
       "pushed_at": "2026-12-18T22:08:49Z",
-      "stars": 0
-    },
-    {
-      "name": "padma-news",
-      "language": "JavaScript",
-      "pushed_at": "2026-12-07T17:01:48Z",
       "stars": 0
     },
     {
